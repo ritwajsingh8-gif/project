@@ -1,0 +1,6 @@
+{
+  "name": "Brew & Bite — Dehradun Café",
+  "description": "Fresh Brews. Good Food. Great Vibes. Premium neighbourhood café on Rajpur Road, Dehradun.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
